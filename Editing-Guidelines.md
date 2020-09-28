@@ -19,7 +19,15 @@ git clone https://github.com/japandreamin/web-2021.git
 ```
 
 ## ページを編集する
+以下は VS Code を使用した操作を記載していますが、任意のエディタやターミナルを使用して構いません。
 
+### 1. 作業用のブランチを作成する。
+
+### 2. ローカルで変更をプレビューする。
+
+### 3. ブランチをプッシュする。
+
+### 4. プルリクエストを作成する。
 
 ## デザインを変更する
-Web サイトのテーマは、(@japandreamin/ohana-theme-hugo)[https://github.com/japandreamin/ohama-theme-hugo] で管理しています。
+Web サイトのテーマは、[@japandreamin/ohana-theme-hugo](https://github.com/japandreamin/ohama-theme-hugo) で管理しています。
