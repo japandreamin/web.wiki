@@ -19,15 +19,36 @@ git clone https://github.com/japandreamin/web-2021.git
 ```
 
 ## ページを編集する
-以下は VS Code を使用した操作を記載していますが、任意のエディタやターミナルを使用して構いません。
+以下は VS Code を使用した操作を記載していますが、任意のエディタやターミナルを使用して構いません。[『Qiita - VSCodeでのGitの基本操作まとめ』](https://qiita.com/y-tsutsu/items/2ba96b16b220fb5913be)も合わせて確認してください。
 
 ### 1. 作業用のブランチを作成する。
+画面左下に作成したブランチ名が表示されていればOKです。
+
+<img width="243" alt="branch" src="https://user-images.githubusercontent.com/1404346/95016846-903e6e80-0690-11eb-9630-eb57b534553c.png">
 
 ### 2. ローカルで変更をプレビューする。
+ターミナルで、
+```
+hugo server
+```
+を実行します。ブラウザで http://localhost:1313/ を開くとサイトをプレビューできます。
 
 ### 3. ブランチをプッシュする。
 
 ### 4. プルリクエストを作成する。
+https://github.com/japandreamin/web-2021/pulls から `master` ブランチに対してプルリクエストを作成します。
+
+プレビューサイトでの表示を確認します。
+
+<img width="70%" border="1" src="https://user-images.githubusercontent.com/1404346/95017090-19a27080-0692-11eb-8bd7-63e1edca6699.png">
+
+レビュー後、`master` にマージされると本番サイトが更新されます。
 
 ## デザインを変更する
 Web サイトのテーマは、[@japandreamin/ohana-theme-hugo](https://github.com/japandreamin/ohama-theme-hugo) で管理しています。
+
+### 最新版のテーマを取り込む
+```
+git submodule update --remote
+```
+を実行すると、サブモジュールのパスが変更されるため、それを add & commit してください。
