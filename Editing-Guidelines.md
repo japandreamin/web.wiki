@@ -1,5 +1,9 @@
 ページやコンテンツを更新するための手順を記載するページです。
 
+* [環境設定](#環境設定)
+* [ページを編集する](#ページを編集する)
+* [デザインを変更する](#デザインを変更する)
+
 ## 環境設定
 ### 1. GitHub にアカウントを作る
 Team に招待します。
@@ -46,6 +50,9 @@ https://github.com/japandreamin/web-2021/pulls から `master` ブランチに�
 
 ## デザインを変更する
 Web サイトのテーマは、[@japandreamin/ohana-theme-hugo](https://github.com/japandreamin/ohama-theme-hugo) で管理しています。
+
+### デザインのプレビュー
+上記リポジトリを clone して、 `npm install` 後、`npm run start` (`hugo server` を実行中の場合は別ターミナルウィンドウで) すると、SCSSをリアルタイムプレビューできます。コンパイルするには `npm run build` を実行してください。
 
 ### 最新版のテーマを取り込む
 ```
