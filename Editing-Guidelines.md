@@ -19,13 +19,7 @@ Japan Dreamin' の Web サイトは静的サイトジェネレータの Hugo を
 ### 4. リポジトリを clone する
 以下のコマンドを実行します。
 ```
-git clone https://github.com/japandreamin/web-2021.git
-```
-
-### 5. テーマをインストールする
-clone先のフォルダで、以下のコマンドを実行します。
-```
-git submodule add https://github.com/japandreamin/ohana-theme-hugo themes/ohana-theme-hugo
+git clone -recurse-submodules --depth https://github.com/japandreamin/web-2021.git japandreamin-web2021
 ```
 
 ## ページを編集する
