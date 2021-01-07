@@ -19,7 +19,7 @@ Japan Dreamin' の Web サイトは静的サイトジェネレータの Hugo を
 ### 4. リポジトリを clone する
 以下のコマンドを実行します。
 ```
-git clone -recurse-submodules --depth https://github.com/japandreamin/web-2021.git japandreamin-web2021
+git clone --recurse-submodules --depth https://github.com/japandreamin/web-2021.git japandreamin-web2021
 ```
 
 ## ページを編集する
