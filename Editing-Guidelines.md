@@ -22,6 +22,12 @@ Japan Dreamin' の Web サイトは静的サイトジェネレータの Hugo を
 git clone https://github.com/japandreamin/web-2021.git
 ```
 
+### 5. テーマをインストールする
+clone先のフォルダで、以下のコマンドを実行します。
+```
+git submodule add https://github.com/japandreamin/ohana-theme-hugo themes/ohana-theme-hugo
+```
+
 ## ページを編集する
 以下は VS Code を使用した操作を記載していますが、任意のエディタやターミナルを使用して構いません。[『Qiita - VSCodeでのGitの基本操作まとめ』](https://qiita.com/y-tsutsu/items/2ba96b16b220fb5913be)も合わせて確認してください。
 
