@@ -40,7 +40,7 @@ hugo serve
 ### 3. ブランチをプッシュする。
 
 ### 4. プルリクエストを作成する。
-https://github.com/japandreamin/web-2021/pulls から `master` ブランチに対してプルリクエストを作成します。
+https://github.com/japandreamin/web/pulls から `main` ブランチに対してプルリクエストを作成します。
 
 プレビューサイトでの表示を確認します。
 
