@@ -19,7 +19,7 @@ Japan Dreamin' の Web サイトは静的サイトジェネレータの Hugo を
 ### 4. リポジトリを clone する
 以下のコマンドを実行します。
 ```
-git clone --recurse-submodules --depth https://github.com/japandreamin/web-2021.git japandreamin-web2021
+git clone --recurse-submodules --depth https://github.com/japandreamin/web.git japandreamin-web
 ```
 
 ## ページを編集する
@@ -33,7 +33,7 @@ git clone --recurse-submodules --depth https://github.com/japandreamin/web-2021.
 ### 2. ローカルで変更をプレビューする。
 ターミナルで、
 ```
-hugo server
+hugo serve
 ```
 を実行します。ブラウザで http://localhost:1313/ を開くとサイトをプレビューできます。
 
